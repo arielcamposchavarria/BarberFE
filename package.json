@@ -16,11 +16,11 @@
   "dependencies": {
     "@heroicons/vue": "^2.2.0",
     "@nuxtjs/tailwindcss": "^6.14.0",
-    "@pinia/nuxt": "^0.11.3",
+    "@pinia/nuxt": "^1.0.1",
     "leaflet": "^1.9.4",
-    "nuxt": "^4.4.8",
-    "pinia": "^3.0.4",
-    "vue": "^3.5.35",
+    "nuxt": "^4.5.0",
+    "pinia": "^4.0.2",
+    "vue": "^3.5.40",
     "vue-router": "^5.1.0"
   },
   "devDependencies": {
